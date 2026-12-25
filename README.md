@@ -198,6 +198,25 @@ In-JVM bash sandbox for AI agents: a POSIX-style bash with 160+ commands re-impl
 - **License:** MIT
 - **Pricing:** Free and open source
 
+### [HighClaws](https://highclaws.com/)
+[Website](https://highclaws.com/) | [GitHub](https://github.com/highclaws-com/highclaws-core)
+
+Open-source cloud sandbox platform for Hermes agents: Proxmox KVM-isolated sandboxes on bare metal or a spare PC with web console, shared browser, automatic backups and billing.
+
+- **Isolation:** Proxmox KVM virtual machines
+- **Key features:** Web console, browser shared with the agent, automatic backups of agents, worktrees and databases, one-click browser login backups, thin CLI with private tunnel remote desktop, multi-tenant quotas, Stripe billing
+- **Cold start:** Not specified
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes
+- **SDKs:** Not specified
+- **License:** AGPL-3.0
+- **Pricing:** Free trial; paid plans from $11.99/month per compute unit
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
